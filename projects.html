@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | M. A. Niranjani Nair</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">M.A.N.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="content-section">
+        <h1 class="page-title">My Projects</h1>
+        <p>Some of the projects I have completed during my learning journey.</p>
+
+        <div class="project-filters">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="deep-learning">Deep Learning</button>
+            <button data-filter="machine-learning">Machine Learning</button>
+            <button data-filter="computer-vision">Computer Vision</button>
+        </div>
+
+        <div class="card-container">
+
+            <div class="content-card project-card" data-category="deep-learning">
+                <h2>Image Deblurring Using Deep Learning</h2>
+                <p><strong>Technologies:</strong> Python, Deep Learning, Restormer, U-Net</p>
+                <p>
+                    Developed a deep learning project focused on restoring
+                    blurred images and improving image quality using
+                    Restormer and U-Net architectures.
+                </p>
+                <a href="https://github.com/Niranjani26/Deep_Learning_Project"
+                   target="_blank" rel="noopener noreferrer">
+                    View GitHub Project →
+                </a>
+            </div>
+
+            <div class="content-card project-card" data-category="computer-vision">
+                <h2>YOLO Object Detection – Aquarium Dataset</h2>
+                <p><strong>Technologies:</strong> Python, YOLO, Computer Vision</p>
+                <p>
+                    Implemented an object detection model using YOLO
+                    to identify and classify aquatic animals in aquarium
+                    images.
+                </p>
+            </div>
+
+            <div class="content-card project-card" data-category="machine-learning">
+                <h2>Boston Housing Price Prediction</h2>
+                <p><strong>Technologies:</strong> Python, Machine Learning, Regression</p>
+                <p>
+                    Built a regression-based machine learning model
+                    to predict housing prices using relevant property
+                    and location-related features.
+                </p>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 M. A. Niranjani Nair. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
