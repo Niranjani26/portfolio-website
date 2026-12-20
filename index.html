@@ -1,116 +1,126 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f6fb;
-            color: #222;
-        }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        header {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 60px 20px;
-        }
+    <title>M. A. Niranjani Nair | Portfolio</title>
 
-        nav {
-            background: #1e3a8a;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        section {
-            background: white;
-            margin: 25px auto;
-            padding: 30px;
-            max-width: 850px;
-            border-radius: 12px;
-        }
-
-        h2 {
-            color: #1e3a8a;
-        }
-
-        .project {
-            background: #eef2ff;
-            padding: 15px;
-            margin: 12px 0;
-            border-radius: 8px;
-        }
-
-        footer {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-<header>
-    <h1>Welcome to My Portfolio</h1>
-    <p>Data Science Student | Technology Enthusiast</p>
-</header>
+    <header>
+        <nav class="navbar">
+            <div class="logo">M.A.N.</div>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>Hello! I am a Data Science student interested in
-    programming, machine learning and technology.</p>
-</section>
+    <main>
 
-<section id="skills">
-    <h2>My Skills</h2>
-    <ul>
-        <li>Python</li>
-        <li>HTML and CSS</li>
-        <li>Machine Learning</li>
-        <li>Data Analysis</li>
-    </ul>
-</section>
+        <section class="hero">
 
-<section id="projects">
-    <h2>My Projects</h2>
+            <div class="hero-content">
 
-    <div class="project">
-        <h3>Machine Learning Project</h3>
-        <p>A project involving machine learning techniques.</p>
-    </div>
+                <p class="subtitle">ASPIRING DATA SCIENTIST</p>
 
-    <div class="project">
-        <h3>Web Development Project</h3>
-        <p>A website developed using HTML, CSS and JavaScript.</p>
-    </div>
-</section>
+                <h1>
+                    Hello, I'm <br>
+                    <span>M. A. Niranjani Nair</span>
+                </h1>
 
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: manairniranjani.com</p>
-    <p>GitHub: github.com/Niranjani26</p>
-</section>
+                <h2>Turning Data into Meaningful Insights.</h2>
 
-<footer>
-    <p>© 2026 My Portfolio. All Rights Reserved.</p>
-</footer>
+                <p class="intro">
+                    I am an Integrated M.Sc. Data Science student
+                    at Amrita Vishwa Vidyapeetham, passionate about
+                    data analysis, machine learning and technology.
+
+                    I enjoy exploring data, solving problems and
+                    continuously developing my technical skills.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="projects.html" class="btn">
+                        Explore My Projects
+                    </a>
+
+                    <a href="contact.html" class="btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-design">
+
+                <div class="circle">
+                    <span>DATA</span>
+                    <span>SCIENCE</span>
+                    <span>INNOVATION</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="highlights">
+
+            <h2>What Defines Me</h2>
+
+            <div class="highlight-container">
+
+                <div class="highlight-card">
+                    <h3>Problem Solving</h3>
+                    <p>
+                        Approaching challenges with analytical
+                        thinking and logical reasoning.
+                    </p>
+                </div>
+
+                <div class="highlight-card">
+                    <h3>Continuous Learning</h3>
+                    <p>
+                        Exploring new technologies and
+                        expanding my technical knowledge.
+                    </p>
+                </div>
+
+                <div class="highlight-card">
+                    <h3>Collaboration</h3>
+                    <p>
+                        Working with teams and sharing ideas
+                        to achieve common goals.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>
+            © 2026 M. A. Niranjani Nair |
+            Aspiring Data Scientist
+        </p>
+    </footer>
 
 </body>
 </html>
